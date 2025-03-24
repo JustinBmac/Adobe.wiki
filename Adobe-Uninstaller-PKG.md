@@ -1,5 +1,10 @@
 This page will detail the bash script that is included in the Adobe Uninstaller PKG.
 
+## Adobe Uninstaller Script
+
+Here is the bash script to uninstall Adobe apps:
+
+```bash
 #!/bin/bash
 # Navigate to the Shared folder
 cd /Users/Shared
