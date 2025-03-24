@@ -1,0 +1,1 @@
+This page will detail the bash script that is included in the Adobe Uninstaller PKG.
